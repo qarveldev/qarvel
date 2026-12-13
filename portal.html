@@ -47,13 +47,14 @@ a{color:#B8B8B8;text-decoration:none}a:hover{color:#FFFFFF}
 @media (prefers-reduced-motion:reduce){.trc .p,.cdv .p{animation:none;opacity:0}}
 .tb td,.tb th{padding:11px 14px;border-bottom:1px solid #24252C;text-align:left;white-space:nowrap}
 .tb th{font-size:11px;font-weight:400;color:#B8B8B8}
+.snav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px 24px;padding:14px 32px;background:#18191F}.snav-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 48px;font-size:18px;font-weight:600;letter-spacing:.02em}.snav-links a{padding:8px 0}@media (max-width:860px){.snav{display:flex;justify-content:space-between;padding:12px 16px}.snav>span{display:none}.snav-full{display:none!important}.snav-mark{display:block!important}.snav-links{flex-wrap:nowrap;gap:18px;font-size:15px}}@media (max-width:400px){.snav-links{gap:12px;font-size:13px}}
 </style>
 </head>
 <body>
 <div style="font-family: 'Source Code Pro', ui-monospace, Menlo, monospace; color: #FFFFFF; font-size: 15px; line-height: 1.5; background: #101014; min-height: 100vh">
-<nav style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; padding: 14px 28px; background: #18191F">
-<a href="index.html" style="display: flex; align-items: center" aria-label="Plainsight Capital home"><img src="/brand/plainsight-logo-header-dark.svg" alt="Plainsight Capital" style="height: 60px; width: auto; max-width: 70vw; display: block"></a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 28px; font-size: 16px"><a href="index.html" style="color: #B8B8B8">Home</a><a href="ledger.html" style="color: #B8B8B8">Ledger</a><a href="index.html#paper" style="color: #B8B8B8">Whitepaper</a><a href="portal.html" style="color: #FFFFFF">Login</a></div>
+<nav class="snav">
+<a href="index.html" style="display: flex; align-items: center" aria-label="Plainsight Capital home"><img src="/brand/plainsight-logo-header-dark.svg" alt="Plainsight Capital" class="snav-full" style="height: 48px; width: auto; max-width: 70vw; display: block"><img src="/brand/plainsight-mark-dark.svg" alt="" class="snav-mark" style="height: 36px; width: 36px; display: none"></a>
+<div class="snav-links"><a href="index.html" style="color: #B8B8B8">Home</a><a href="ledger.html" style="color: #B8B8B8">Ledger</a><a href="index.html#paper" style="color: #B8B8B8">Whitepaper</a><a href="portal.html" style="color: #FFFFFF">Login</a></div><span aria-hidden="true"></span>
 </nav>
 <main style="max-width: 1040px; margin: 0 auto; padding: 0 28px">
 <div id="dash" hidden>
