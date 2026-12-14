@@ -3,37 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plainsight Capital · Every trade in plain sight</title>
-<meta name="description" content="Plainsight Capital is a crypto fund that trades in public. Every trade is recorded on-chain.">
+<title>Qarvel · Tools for traders</title>
+<meta name="description" content="Qarvel builds crypto tools and automations for active traders. You call it, we build it.">
 <link rel="icon" href="/brand/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
 <meta name="theme-color" content="#101014">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Plainsight Capital">
-<meta property="og:title" content="Plainsight Capital · Every trade in plain sight">
-<meta property="og:description" content="Plainsight Capital is a crypto fund that trades in public. Every trade is recorded on-chain.">
+<meta property="og:site_name" content="Qarvel">
+<meta property="og:title" content="Qarvel · Tools for traders">
+<meta property="og:description" content="Crypto tools and automations for active traders. You call it, we build it.">
 <meta property="og:url" content="https://qarvel.xyz/">
-<meta property="og:image" content="https://qarvel.xyz/brand/og-image.png">
+<meta property="og:image" content="https://qarvel.xyz/brand/qarvel-og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Plainsight Capital logo. Every trade in plain sight.">
+<meta property="og:image:alt" content="Qarvel logo. Tools for traders. You call it, we build it.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Plainsight Capital · Every trade in plain sight">
-<meta name="twitter:description" content="Plainsight Capital is a crypto fund that trades in public. Every trade is recorded on-chain.">
-<meta name="twitter:image" content="https://qarvel.xyz/brand/og-image.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&amp;display=swap">
+<meta name="twitter:title" content="Qarvel · Tools for traders">
+<meta name="twitter:description" content="Crypto tools and automations for active traders. You call it, we build it.">
+<meta name="twitter:image" content="https://qarvel.xyz/brand/qarvel-og.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600;700&family=Space+Grotesk:wght@700&display=swap">
 <style>
-body{margin:0;background:#101014}
-a{color:#B8B8B8;text-decoration:none}a:hover{color:#FFFFFF}
-.cs{position:relative}
+:root{color-scheme:dark;--bg:#101014;--nav:#18191F;--ln:#2E2F38;--sub:#B8B8B8;--ink:#EDEDED;--cy:#00ECFC;--or:#E0784D;--ye:#FFF185;--pk:#FA7A89}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 'Source Code Pro',ui-monospace,Menlo,monospace;overflow-x:clip}
+a{color:var(--sub);text-decoration:none}a:hover{color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 24px;background:var(--nav)}
+.brand{display:flex;align-items:center;gap:12px}
+.wm{font:700 30px/1 'Space Grotesk',system-ui,sans-serif;color:#fff;letter-spacing:-.01em}
+.wm b{position:relative;display:inline-block;font-weight:700}
+.wm b::after{content:"";position:absolute;left:50%;top:.14em;width:.13em;height:.13em;transform:translateX(-50%);background:var(--cy)}
+nav .wm b::after{top:.02em}
+nav .lk{display:flex;gap:24px;font-size:16px;font-weight:600}
+nav .lk a:first-child{color:#fff}
+main{max-width:1240px;margin:0 auto;padding:0 20px 80px}
+header{text-align:center;padding:64px 0 36px}
+.logo{display:inline-flex;align-items:center;gap:clamp(16px,3vw,32px);margin:0}
+.logo svg{width:clamp(64px,11vw,128px);height:auto}
+.logo .wm{font-size:clamp(64px,12vw,140px)}
+.logo .wm b::after{top:.07em}
+.tag{margin:28px 0 0;font-size:clamp(17px,2.2vw,22px);color:#fff;font-weight:600}
+.sub{margin:12px auto 0;max-width:620px;color:var(--sub);font-size:15px}
+.joke{margin:14px auto 0;max-width:620px;color:#6A6B75;font-size:13px}.joke b{color:var(--ye);font-weight:600}
+.flt{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:32px 0 8px}
+.flt button{font:600 13px 'Source Code Pro',monospace;background:transparent;color:var(--sub);border:1px solid var(--ln);padding:0 14px;min-height:40px;cursor:pointer}
+.flt button[aria-pressed=true]{color:var(--bg);background:var(--cy);border-color:var(--cy)}
+button:focus-visible,a:focus-visible{outline:2px solid var(--ye);outline-offset:2px}
+.grid{display:flex;flex-direction:column;gap:28px;max-width:1080px;margin:28px auto 0}
+.cd{position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);grid-template-areas:"cv ." "cv top" "cv hl" "cv pt" "cv .";grid-template-rows:1fr auto auto auto 1fr;gap:12px 48px;padding:48px 40px}
+.cd canvas{grid-area:cv;margin:0;align-self:center}.cd .top{grid-area:top;align-self:end}.cd .hl{grid-area:hl}.cd .pt{grid-area:pt}
 .ck{position:absolute;width:14px;height:14px;border:0 solid #4A4B55;pointer-events:none}
-.ck.tl{top:0;left:0;border-width:1px 0 0 1px}.ck.tr{top:0;right:0;border-width:1px 1px 0 0}.ck.bl{bottom:0;left:0;border-width:0 0 1px 1px}.ck.br{bottom:0;right:0;border-width:0 1px 1px 0}
+.ck.a{top:0;left:0;border-width:1px 0 0 1px}.ck.b{top:0;right:0;border-width:1px 1px 0 0}.ck.c{bottom:0;left:0;border-width:0 0 1px 1px}.ck.d{bottom:0;right:0;border-width:0 1px 1px 0}
 .trc{position:absolute;pointer-events:none;overflow:visible}
 .trc .b{fill:none;stroke:#2E2F38}
 .trc .p{fill:none;stroke-width:1.6;stroke-dasharray:30 400;animation:tr 4.4s linear infinite}
 @keyframes tr{from{stroke-dashoffset:30}to{stroke-dashoffset:-400}}
-.cdv{position:relative;height:21px;pointer-events:none}
+.cdv{position:relative;height:21px;pointer-events:none;margin-top:8px}
 .cdv::before{content:"";position:absolute;left:0;right:0;top:10px;height:1px;background:#2E2F38}
 .cdv .t{position:absolute;top:7px;width:1px;height:7px;background:#6A6B75}.cdv .t.l{left:0}.cdv .t.r{right:0}
 .cdv .n{position:absolute;left:50%;top:6px;width:9px;height:9px;margin-left:-4.5px;border:1px solid #E0784D;background:#101014}
@@ -44,126 +69,33 @@ a{color:#B8B8B8;text-decoration:none}a:hover{color:#FFFFFF}
 @keyframes pl{0%{left:0;opacity:0}8%{opacity:1}86%{opacity:1}100%{left:calc(50% - 62px);opacity:0}}
 @keyframes pr{0%{right:0;opacity:0}8%{opacity:1}86%{opacity:1}100%{right:calc(50% - 62px);opacity:0}}
 @keyframes bl{50%{opacity:.35}}
-@media (prefers-reduced-motion:reduce){.trc .p,.cdv .p{animation:none;opacity:0}}
-.tb td,.tb th{padding:11px 14px;border-bottom:1px solid #24252C;text-align:left;white-space:nowrap}
-.tb th{font-size:11px;font-weight:400;color:#B8B8B8}
-.snav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px 24px;padding:14px 32px;background:#18191F}.snav-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 48px;font-size:18px;font-weight:600;letter-spacing:.02em}.snav-links a{padding:8px 0}@media (max-width:860px){.snav{display:flex;justify-content:space-between;padding:12px 16px}.snav>span{display:none}.snav-full{display:none!important}.snav-mark{display:block!important}.snav-links{flex-wrap:nowrap;gap:18px;font-size:15px}}@media (max-width:400px){.snav-links{gap:12px;font-size:13px}}
+.top{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.num{color:var(--or);font-weight:700;font-size:18px}
+h2{margin:0;font:700 26px/1.1 'Space Grotesk',system-ui,sans-serif;color:#fff}
+.area{margin-left:auto;font-size:12px;color:var(--sub)}
+canvas{display:block;width:100%;aspect-ratio:16/9;margin:16px 0 10px;background:var(--bg)}
+.hl{font-size:13px;font-weight:600;color:var(--cy);margin:6px 0 0;overflow-wrap:anywhere}
+.pt{margin:0;color:var(--ink)}
+footer{color:var(--sub);font-size:12px;text-align:center;padding:24px 20px 40px}
+@media(max-width:820px){.cd{grid-template-columns:minmax(0,1fr);grid-template-areas:"top" "cv" "hl" "pt";grid-template-rows:none;padding:28px 20px}}
+@media(max-width:600px){nav{padding:12px 16px}.wm{font-size:26px}.cd{padding:20px 16px}h2{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.trc .p,.cdv .p,.cdv .n::after{animation:none;opacity:0}}
 </style>
 </head>
 <body>
-<div style="font-family: 'Source Code Pro', ui-monospace, Menlo, monospace; color: #FFFFFF; font-size: 15px; line-height: 1.5; background: #101014; min-height: 100vh">
-<nav class="snav">
-<a href="index.html" style="display: flex; align-items: center" aria-label="Plainsight Capital home"><img src="/brand/plainsight-logo-header-dark.svg" alt="Plainsight Capital" class="snav-full" style="height: 48px; width: auto; max-width: 70vw; display: block"><img src="/brand/plainsight-mark-dark.svg" alt="" class="snav-mark" style="height: 36px; width: 36px; display: none"></a>
-<div class="snav-links"><a href="index.html" style="color: #FFFFFF">Home</a><a href="ledger.html" style="color: #B8B8B8">Ledger</a><a href="index.html#paper" style="color: #B8B8B8">Whitepaper</a><a href="portal.html" style="color: #00ECFC">Login</a></div><span aria-hidden="true"></span>
-</nav>
-<main style="max-width: 1040px; margin: 0 auto; padding: 0 28px">
-<header style="text-align: center; padding: 64px 0 36px">
-<h1 style="font-size: clamp(48px, 7vw, 76px); font-weight: 600; letter-spacing: .02em; margin: 0; line-height: 1"><img src="/brand/plainsight-logo-horizontal-dark.svg" alt="Plainsight Capital" style="height: clamp(64px, 11vw, 120px); width: auto; max-width: 100%; display: block; margin: 0 auto"></h1>
-<p style="margin: 14px 0 0; font-size: 17px; color: #EDEDED">You invest. We trade it for you. You see every move.</p><p style="margin: 8px auto 0; font-size: 14px; color: #B8B8B8; max-width: 600px">Hand us your capital and we manage it, so you don't need the time or the screens. Log in whenever you like to see your balance and open positions, and check every trade we make against the public record on-chain.</p>
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px 48px; margin-top: 36px">
-<div style="text-align: center; min-width: 140px"><div style="font-size: 26px; color: #E0784D">+[X]%</div><div style="font-size: 11px; color: #B8B8B8; letter-spacing: .06em">NET RETURN SINCE START</div></div><div style="text-align: center; min-width: 140px"><div style="font-size: 26px; color: #FFFFFF">[N]</div><div style="font-size: 11px; color: #B8B8B8; letter-spacing: .06em">TRADES ON-CHAIN</div></div><div style="text-align: center; min-width: 140px"><div style="font-size: 26px; color: #00ECFC">[N]</div><div style="font-size: 11px; color: #B8B8B8; letter-spacing: .06em">OPEN NOW</div></div><div style="text-align: center; min-width: 140px"><div style="font-size: 26px; color: #FFFFFF">[N]</div><div style="font-size: 11px; color: #B8B8B8; letter-spacing: .06em">DAYS LIVE</div></div>
-</div>
-<p style="font-size: 11px; color: #B8B8B8; margin: 18px 0 0">Wallet 0x[address] · last synced [time]</p>
+<nav><a class="brand" href="/" aria-label="Qarvel home"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><path d="M40 6 H58 V58 H6 V6 H24" fill="none" stroke="#E0784D" stroke-width="4.5"/><rect x="23" y="23" width="18" height="18" fill="#00ECFC"/></svg><span class="wm">q<b>a</b>rv<b>e</b>l</span></a><div class="lk"><a href="#tools">Tools</a></div></nav>
+<main>
+<header>
+<h1 class="logo" aria-label="Qarvel"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M40 6 H58 V58 H6 V6 H24" fill="none" stroke="#E0784D" stroke-width="4.5"/><rect x="23" y="23" width="18" height="18" fill="#00ECFC"/></svg><span class="wm" aria-hidden="true">q<b>a</b>rv<b>e</b>l</span></h1>
+<p class="tag">Tools for traders. You call it, we build it.</p>
+<p class="sub">Qarvel builds crypto tools and automations for active traders. Here are 30 we could build next. Every chart runs on mock data.</p>
+<p class="joke"><b>Dark mode only.</b> We'll build a light theme into your tool if you ask. Never into this site.</p>
+<div class="flt" id="flt"></div>
 </header>
-<div class="cdv" aria-hidden="true"><i class="t l"></i><i class="t r"></i><i class="p l"></i><i class="p r"></i><i class="n"></i></div>
-<section id="record" class="cs" style="display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: center; justify-content: center; padding: 56px 40px; margin: 28px 0">
-<span class="ck tl" aria-hidden="true"></span><span class="ck tr" aria-hidden="true"></span><span class="ck bl" aria-hidden="true"></span><span class="ck br" aria-hidden="true"></span>
-<svg class="trc" width="24" height="160" style="left: -1px; top: 34px" aria-hidden="true"><path class="b" d="M0.5 0 V70 L12.5 82 V156"></path><path class="p" d="M0.5 0 V70 L12.5 82 V156" stroke="#E0784D"></path><circle cx="12.5" cy="156" r="3" fill="#101014" stroke="#E0784D"></circle></svg>
-<svg class="trc" width="24" height="160" style="right: -1px; bottom: 34px" aria-hidden="true"><path class="b" d="M23.5 160 V90 L11.5 78 V4"></path><path class="p" d="M23.5 160 V90 L11.5 78 V4" stroke="#00ECFC"></path><circle cx="11.5" cy="4" r="3" fill="#101014" stroke="#00ECFC"></circle></svg>
-<figure style="margin: 0; flex: 1 1 380px; max-width: 480px">
-<svg viewBox="0 0 450 220" style="width: 100%; height: auto; display: block; font-family: 'Source Code Pro', ui-monospace, Menlo, monospace" role="img" aria-label="Fund equity since inception, sample shape">
-<defs><linearGradient id="eq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0784D" stop-opacity=".45"></stop><stop offset="1" stop-color="#E0784D" stop-opacity="0"></stop></linearGradient></defs>
-<line x1="40" y1="0" x2="40" y2="210" stroke="#3A3B44"></line><line x1="40" y1="210" x2="440" y2="210" stroke="#3A3B44"></line><text x="32" y="164" fill="#B8B8B8" font-size="11" text-anchor="end">[x]</text><text x="32" y="104" fill="#B8B8B8" font-size="11" text-anchor="end">[x]</text><text x="32" y="44" fill="#B8B8B8" font-size="11" text-anchor="end">[x]</text><path d="M40.0 200.8 L50.2 204.4 L60.4 200.0 L70.6 204.8 L80.8 202.3 L91.0 202.4 L101.2 205.0 L111.4 202.9 L121.6 205.0 L131.8 204.1 L142.0 205.0 L152.2 205.0 L162.4 204.2 L172.6 197.0 L182.8 201.0 L193.0 203.4 L203.2 199.4 L213.4 190.2 L223.6 187.0 L233.8 186.6 L244.0 177.0 L254.2 182.3 L264.4 174.5 L274.6 175.9 L284.8 179.6 L295.0 183.7 L305.2 184.8 L315.4 177.7 L325.6 180.8 L335.8 177.5 L346.0 173.3 L356.2 173.3 L366.4 170.6 L376.6 175.6 L386.8 180.6 L397.0 183.3 L407.2 178.4 L417.4 177.6 L427.6 178.6 L437.8 175.2 L437.8 210 L40 210 Z" fill="url(#eq)"></path><path d="M40.0 200.8 L50.2 204.4 L60.4 200.0 L70.6 204.8 L80.8 202.3 L91.0 202.4 L101.2 205.0 L111.4 202.9 L121.6 205.0 L131.8 204.1 L142.0 205.0 L152.2 205.0 L162.4 204.2 L172.6 197.0 L182.8 201.0 L193.0 203.4 L203.2 199.4 L213.4 190.2 L223.6 187.0 L233.8 186.6 L244.0 177.0 L254.2 182.3 L264.4 174.5 L274.6 175.9 L284.8 179.6 L295.0 183.7 L305.2 184.8 L315.4 177.7 L325.6 180.8 L335.8 177.5 L346.0 173.3 L356.2 173.3 L366.4 170.6 L376.6 175.6 L386.8 180.6 L397.0 183.3 L407.2 178.4 L417.4 177.6 L427.6 178.6 L437.8 175.2" fill="none" stroke="#E0784D" stroke-width="1.6"></path></svg>
-<figcaption style="font-size: 11px; color: #B8B8B8; margin-top: 8px; padding-left: 40px">Sample data · live feed coming soon</figcaption>
-</figure><div style="flex: 1 1 300px; max-width: 380px">
-<h2 style="font-size: 20px; font-weight: 600; margin: 0 0 20px">Track record</h2>
-<p style="margin: 0 0 16px; color: #EDEDED; line-height: 1.55">Plainsight Capital trades from a public account on Hyperliquid. Every entry and exit is recorded on-chain where anyone can look it up, and the curve on the left is built from that same record.</p><p style="margin: 0 0 16px; color: #EDEDED; line-height: 1.55">Since inception: <span style="color: #E0784D">+[X]%</span>, max drawdown <span style="color: #FA7A89">-[X]%</span>.</p>
-<div style="display: flex; flex-direction: column; gap: 4px; margin-top: 22px; font-weight: 600"><a href="ledger.html" style="color: #FFF185">See the full ledger</a><a href="#invest" style="color: #E0784D">Request investor access</a></div>
-</div>
-</section>
-<div class="cdv" aria-hidden="true"><i class="t l"></i><i class="t r"></i><i class="p l"></i><i class="p r"></i><i class="n"></i></div>
-<section id="roi" class="cs" style="display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: center; justify-content: center; padding: 56px 40px; margin: 28px 0">
-<span class="ck tl" aria-hidden="true"></span><span class="ck tr" aria-hidden="true"></span><span class="ck bl" aria-hidden="true"></span><span class="ck br" aria-hidden="true"></span>
-<svg class="trc" width="24" height="160" style="left: -1px; top: 34px" aria-hidden="true"><path class="b" d="M0.5 0 V70 L12.5 82 V156"></path><path class="p" d="M0.5 0 V70 L12.5 82 V156" stroke="#E0784D"></path><circle cx="12.5" cy="156" r="3" fill="#101014" stroke="#E0784D"></circle></svg>
-<svg class="trc" width="24" height="160" style="right: -1px; bottom: 34px" aria-hidden="true"><path class="b" d="M23.5 160 V90 L11.5 78 V4"></path><path class="p" d="M23.5 160 V90 L11.5 78 V4" stroke="#00ECFC"></path><circle cx="11.5" cy="4" r="3" fill="#101014" stroke="#00ECFC"></circle></svg>
-<figure style="margin: 0; flex: 1 1 380px; max-width: 480px">
-<svg viewBox="0 0 450 236" style="width: 100%; height: auto; display: block; font-family: 'Source Code Pro', ui-monospace, Menlo, monospace" role="img" aria-label="Return by year, placeholder values"><line x1="40" y1="0" x2="40" y2="210" stroke="#3A3B44"></line><line x1="40" y1="210" x2="440" y2="210" stroke="#3A3B44"></line><rect x="90" y="120" width="56" height="90" fill="#FFF185" fill-opacity=".85"></rect><text x="118" y="110" fill="#FFFFFF" font-size="13" text-anchor="middle">+[X]%</text><text x="118" y="228" fill="#B8B8B8" font-size="11" text-anchor="middle">2024</text><rect x="210" y="70" width="56" height="140" fill="#FFF185" fill-opacity=".85"></rect><text x="238" y="60" fill="#FFFFFF" font-size="13" text-anchor="middle">+[X]%</text><text x="238" y="228" fill="#B8B8B8" font-size="11" text-anchor="middle">2025</text><rect x="330" y="140" width="56" height="70" fill="#E0784D" fill-opacity=".85"></rect><text x="358" y="130" fill="#FFFFFF" font-size="13" text-anchor="middle">+[X]%</text><text x="358" y="228" fill="#B8B8B8" font-size="11" text-anchor="middle">2026 YTD</text></svg>
-<figcaption style="font-size: 11px; color: #B8B8B8; margin-top: 8px; padding-left: 40px">Net of fees · placeholder values</figcaption>
-</figure><div style="flex: 1 1 300px; max-width: 380px">
-<h2 style="font-size: 20px; font-weight: 600; margin: 0 0 20px">Yearly ROI</h2>
-<p style="margin: 0 0 16px; color: #EDEDED; line-height: 1.55">Returns are recomputed from raw fills, net of fees. You can recompute the same figure from the public record.</p><p style="margin: 0 0 16px; color: #EDEDED; line-height: 1.55">Month by month breakdown lives on the ledger page.</p>
-<div style="display: flex; flex-direction: column; gap: 4px; margin-top: 22px; font-weight: 600"><a href="ledger.html" style="color: #FFF185">Monthly returns</a><a href="#verify" style="color: #00A6E3">How ROI is calculated</a></div>
-</div>
-</section>
-<div class="cdv" aria-hidden="true"><i class="t l"></i><i class="t r"></i><i class="p l"></i><i class="p r"></i><i class="n"></i></div>
-<section id="trades" class="cs" style="display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: center; justify-content: center; padding: 56px 40px; margin: 28px 0">
-<span class="ck tl" aria-hidden="true"></span><span class="ck tr" aria-hidden="true"></span><span class="ck bl" aria-hidden="true"></span><span class="ck br" aria-hidden="true"></span>
-<svg class="trc" width="24" height="160" style="left: -1px; top: 34px" aria-hidden="true"><path class="b" d="M0.5 0 V70 L12.5 82 V156"></path><path class="p" d="M0.5 0 V70 L12.5 82 V156" stroke="#E0784D"></path><circle cx="12.5" cy="156" r="3" fill="#101014" stroke="#E0784D"></circle></svg>
-<svg class="trc" width="24" height="160" style="right: -1px; bottom: 34px" aria-hidden="true"><path class="b" d="M23.5 160 V90 L11.5 78 V4"></path><path class="p" d="M23.5 160 V90 L11.5 78 V4" stroke="#00ECFC"></path><circle cx="11.5" cy="4" r="3" fill="#101014" stroke="#00ECFC"></circle></svg>
-<figure style="margin: 0; flex: 1 1 380px; max-width: 480px">
-<svg viewBox="0 0 450 220" style="width: 100%; height: auto; display: block; font-family: 'Source Code Pro', ui-monospace, Menlo, monospace" role="img" aria-label="Trades executed per week, sample shape">
-<defs><linearGradient id="cy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00ECFC"></stop><stop offset="1" stop-color="#1E5BD8"></stop></linearGradient></defs>
-<line x1="40" y1="0" x2="40" y2="210" stroke="#3A3B44"></line><line x1="40" y1="210" x2="440" y2="210" stroke="#3A3B44"></line><text x="32" y="164" fill="#B8B8B8" font-size="11" text-anchor="end">[n]</text><text x="32" y="104" fill="#B8B8B8" font-size="11" text-anchor="end">[n]</text><text x="32" y="44" fill="#B8B8B8" font-size="11" text-anchor="end">[n]</text><g transform="translate(36 0)"><rect x="6.0" y="115" width="5" height="95" fill="url(#cy)"></rect><rect x="13.5" y="90" width="5" height="120" fill="url(#cy)"></rect><rect x="21.0" y="90" width="5" height="120" fill="url(#cy)"></rect><rect x="28.5" y="202" width="5" height="8" fill="url(#cy)"></rect><rect x="36.0" y="30" width="5" height="180" fill="url(#cy)"></rect><rect x="43.5" y="186" width="5" height="24" fill="url(#cy)"></rect><rect x="51.0" y="140" width="5" height="70" fill="url(#cy)"></rect><rect x="58.5" y="115" width="5" height="95" fill="url(#cy)"></rect><rect x="66.0" y="60" width="5" height="150" fill="url(#cy)"></rect><rect x="73.5" y="46" width="5" height="164" fill="url(#cy)"></rect><rect x="81.0" y="115" width="5" height="95" fill="url(#cy)"></rect><rect x="88.5" y="202" width="5" height="8" fill="url(#cy)"></rect><rect x="96.0" y="198" width="5" height="12" fill="url(#cy)"></rect><rect x="103.5" y="90" width="5" height="120" fill="url(#cy)"></rect><rect x="111.0" y="202" width="5" height="8" fill="url(#cy)"></rect><rect x="118.5" y="180" width="5" height="30" fill="url(#cy)"></rect><rect x="126.0" y="155" width="5" height="55" fill="url(#cy)"></rect><rect x="133.5" y="155" width="5" height="55" fill="url(#cy)"></rect><rect x="141.0" y="90" width="5" height="120" fill="url(#cy)"></rect><rect x="148.5" y="192" width="5" height="18" fill="url(#cy)"></rect><rect x="156.0" y="54" width="5" height="156" fill="url(#cy)"></rect><rect x="163.5" y="140" width="5" height="70" fill="url(#cy)"></rect><rect x="171.0" y="60" width="5" height="150" fill="url(#cy)"></rect><rect x="178.5" y="60" width="5" height="150" fill="url(#cy)"></rect><rect x="186.0" y="34" width="5" height="176" fill="url(#cy)"></rect><rect x="193.5" y="155" width="5" height="55" fill="url(#cy)"></rect><rect x="201.0" y="115" width="5" height="95" fill="url(#cy)"></rect><rect x="208.5" y="90" width="5" height="120" fill="url(#cy)"></rect><rect x="216.0" y="170" width="5" height="40" fill="url(#cy)"></rect><rect x="223.5" y="202" width="5" height="8" fill="url(#cy)"></rect><rect x="231.0" y="22" width="5" height="188" fill="url(#cy)"></rect><rect x="238.5" y="192" width="5" height="18" fill="url(#cy)"></rect><rect x="246.0" y="170" width="5" height="40" fill="url(#cy)"></rect><rect x="253.5" y="24" width="5" height="186" fill="url(#cy)"></rect><rect x="261.0" y="60" width="5" height="150" fill="url(#cy)"></rect><rect x="268.5" y="90" width="5" height="120" fill="url(#cy)"></rect><rect x="276.0" y="198" width="5" height="12" fill="url(#cy)"></rect><rect x="283.5" y="60" width="5" height="150" fill="url(#cy)"></rect><rect x="291.0" y="55" width="5" height="155" fill="url(#cy)"></rect><rect x="298.5" y="198" width="5" height="12" fill="url(#cy)"></rect><rect x="306.0" y="192" width="5" height="18" fill="url(#cy)"></rect><rect x="313.5" y="155" width="5" height="55" fill="url(#cy)"></rect><rect x="321.0" y="198" width="5" height="12" fill="url(#cy)"></rect><rect x="328.5" y="90" width="5" height="120" fill="url(#cy)"></rect><rect x="336.0" y="155" width="5" height="55" fill="url(#cy)"></rect><rect x="343.5" y="170" width="5" height="40" fill="url(#cy)"></rect><rect x="351.0" y="180" width="5" height="30" fill="url(#cy)"></rect><rect x="358.5" y="202" width="5" height="8" fill="url(#cy)"></rect><rect x="366.0" y="198" width="5" height="12" fill="url(#cy)"></rect><rect x="373.5" y="115" width="5" height="95" fill="url(#cy)"></rect><rect x="381.0" y="186" width="5" height="24" fill="url(#cy)"></rect><rect x="388.5" y="42" width="5" height="168" fill="url(#cy)"></rect></g></svg>
-<figcaption style="font-size: 11px; color: #B8B8B8; margin-top: 8px; padding-left: 40px">Trades per week · sample data</figcaption>
-</figure><div style="flex: 1 1 300px; max-width: 380px">
-<h2 style="font-size: 20px; font-weight: 600; margin: 0 0 20px">Live trades</h2>
-<p style="margin: 0 0 16px; color: #EDEDED; line-height: 1.55">Positions open and close on-chain. Each one links straight to its transaction hash.</p><p style="margin: 0 0 16px; color: #EDEDED; line-height: 1.55">[N] trades over the last [N] days, [N] open right now.</p>
-<div style="display: flex; flex-direction: column; gap: 4px; margin-top: 22px; font-weight: 600"><a href="ledger.html" style="color: #00ECFC">All positions</a><a href="#verify" style="color: #00A6E3">Verify a trade</a></div>
-</div><div style="width: 100%; overflow-x: auto; border-top: 1px solid #2E2F38"><table class="tb" style="width: 100%; border-collapse: collapse; font-size: 13px"><thead><tr><th>PAIR</th><th>SIDE</th><th>SIZE</th><th>ENTRY</th><th>P&amp;L</th><th>OPENED</th><th>PROOF</th></tr></thead><tbody>
-<tr><td>ETH / USDC</td><td style="color: #00ECFC">LONG</td><td>[size]</td><td>[price]</td><td style="color: #00ECFC">+[X]%</td><td style="color: #B8B8B8">[date]</td><td><a href="ledger.html" style="color: #00A6E3">0x9f3a…c21e ↗</a></td></tr>
-<tr><td>BTC / USDC</td><td style="color: #00ECFC">LONG</td><td>[size]</td><td>[price]</td><td style="color: #00ECFC">+[X]%</td><td style="color: #B8B8B8">[date]</td><td><a href="ledger.html" style="color: #00A6E3">0x41bd…7a90 ↗</a></td></tr>
-<tr><td>SOL / USDC</td><td style="color: #FA7A89">SHORT</td><td>[size]</td><td>[price]</td><td style="color: #FA7A89">-[X]%</td><td style="color: #B8B8B8">[date]</td><td><a href="ledger.html" style="color: #00A6E3">0xe07c…19f4 ↗</a></td></tr>
-</tbody></table></div>
-</section>
-<div class="cdv" aria-hidden="true"><i class="t l"></i><i class="t r"></i><i class="p l"></i><i class="p r"></i><i class="n"></i></div>
-<section id="verify" class="cs" style="display: block; padding: 56px 40px; margin: 28px 0">
-<span class="ck tl" aria-hidden="true"></span><span class="ck tr" aria-hidden="true"></span><span class="ck bl" aria-hidden="true"></span><span class="ck br" aria-hidden="true"></span>
-<svg class="trc" width="24" height="160" style="left: -1px; top: 34px" aria-hidden="true"><path class="b" d="M0.5 0 V70 L12.5 82 V156"></path><path class="p" d="M0.5 0 V70 L12.5 82 V156" stroke="#E0784D"></path><circle cx="12.5" cy="156" r="3" fill="#101014" stroke="#E0784D"></circle></svg>
-<svg class="trc" width="24" height="160" style="right: -1px; bottom: 34px" aria-hidden="true"><path class="b" d="M23.5 160 V90 L11.5 78 V4"></path><path class="p" d="M23.5 160 V90 L11.5 78 V4" stroke="#00ECFC"></path><circle cx="11.5" cy="4" r="3" fill="#101014" stroke="#00ECFC"></circle></svg>
-<div style="width: 100%"><h2 style="font-size: 20px; font-weight: 600; margin: 0 0 28px; text-align: center">Verify it yourself</h2>
-<div style="display: flex; flex-wrap: wrap; gap: 32px"><div style="flex: 1 1 220px"><div style="color: #E0784D; font-size: 13px; margin-bottom: 10px">[01]</div><div style="font-weight: 600; margin-bottom: 6px">Trade executes on-chain</div><div style="color: #B8B8B8; font-size: 14px">Orders fill from the fund's public Hyperliquid account. Trades are recorded on-chain, not reported after the fact.</div></div><div style="flex: 1 1 220px"><div style="color: #E0784D; font-size: 13px; margin-bottom: 10px">[02]</div><div style="font-weight: 600; margin-bottom: 6px">The hash is published</div><div style="color: #B8B8B8; font-size: 14px">Each trade links to its transaction, timestamped by the network itself.</div></div><div style="flex: 1 1 220px"><div style="color: #E0784D; font-size: 13px; margin-bottom: 10px">[03]</div><div style="font-weight: 600; margin-bottom: 6px">Anyone checks the math</div><div style="color: #B8B8B8; font-size: 14px">Returns are rebuilt from raw fills, so you can check our numbers against the source.</div></div></div>
-<form style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 36px; justify-content: center">
-<label for="tx" style="width: 100%; text-align: center; font-size: 12px; color: #B8B8B8">Paste any transaction hash from our ledger</label>
-<input id="tx" placeholder="0x…" style="flex: 0 1 460px; min-width: 0; height: 44px; padding: 0 14px; background: #18191F; border: 1px solid #2E2F38; color: #FFFFFF; font: inherit">
-<button type="button" style="height: 44px; padding: 0 22px; background: none; border: 1px solid #00ECFC; color: #00ECFC; font: inherit; font-weight: 600; cursor: pointer">Verify</button>
-</form></div>
-</section>
-<div class="cdv" aria-hidden="true"><i class="t l"></i><i class="t r"></i><i class="p l"></i><i class="p r"></i><i class="n"></i></div>
-<section id="paper" class="cs" style="display: flex; flex-wrap: wrap; gap: 40px 64px; align-items: center; justify-content: center; padding: 56px 40px; margin: 28px 0">
-<span class="ck tl" aria-hidden="true"></span><span class="ck tr" aria-hidden="true"></span><span class="ck bl" aria-hidden="true"></span><span class="ck br" aria-hidden="true"></span>
-<svg class="trc" width="24" height="160" style="left: -1px; top: 34px" aria-hidden="true"><path class="b" d="M0.5 0 V70 L12.5 82 V156"></path><path class="p" d="M0.5 0 V70 L12.5 82 V156" stroke="#E0784D"></path><circle cx="12.5" cy="156" r="3" fill="#101014" stroke="#E0784D"></circle></svg>
-<svg class="trc" width="24" height="160" style="right: -1px; bottom: 34px" aria-hidden="true"><path class="b" d="M23.5 160 V90 L11.5 78 V4"></path><path class="p" d="M23.5 160 V90 L11.5 78 V4" stroke="#00ECFC"></path><circle cx="11.5" cy="4" r="3" fill="#101014" stroke="#00ECFC"></circle></svg>
-<div style="flex: 1 1 380px; max-width: 480px"><div style="border-left: 1px solid #3A3B44; margin-left: 40px"><div style="padding: 0 0 22px 20px"><div style="font-size: 12px; color: #FA7A89">2008 · ~$65B</div><div style="font-size: 15px">Bernard Madoff</div><div style="font-size: 13px; color: #B8B8B8">Statements for trades that never happened</div></div><div style="padding: 0 0 22px 20px"><div style="font-size: 12px; color: #FA7A89">2022 · ~$8B</div><div style="font-size: 15px">FTX / Sam Bankman-Fried</div><div style="font-size: 13px; color: #B8B8B8">Customer funds moved to an affiliated firm, out of sight</div></div><div style="padding: 0 0 22px 20px"><div style="font-size: 12px; color: #00ECFC">NOW</div><div style="font-size: 15px">Plainsight Capital</div><div style="font-size: 13px; color: #B8B8B8">Every trade on a public ledger, from day one</div></div></div></div><div style="flex: 1 1 300px; max-width: 380px">
-<h2 style="font-size: 20px; font-weight: 600; margin: 0 0 20px">Whitepaper</h2>
-<p style="margin: 0 0 16px; color: #EDEDED; line-height: 1.55">The biggest collapses in finance had one thing in common: nobody outside could see the books.</p><p style="margin: 0 0 16px; color: #EDEDED; line-height: 1.55">Our paper walks through each case and shows why trading on a public ledger makes hidden books much harder to keep.</p>
-<div style="display: flex; flex-direction: column; gap: 4px; margin-top: 22px; font-weight: 600"><a href="#paper" style="color: #FA7A89">Read the whitepaper</a><a href="#paper" style="color: #B8B8B8">Download PDF</a></div>
-</div><div style="width: 100%; overflow-x: auto; border-top: 1px solid #2E2F38"><table class="tb" style="width: 100%; border-collapse: collapse; font-size: 13px"><thead><tr><th></th><th>TRADITIONAL REPORTING</th><th>Plainsight Capital</th></tr></thead><tbody>
-<tr><td style="color: #B8B8B8">Trade history</td><td>Monthly PDF</td><td style="color: #00ECFC">Every fill on-chain</td></tr>
-<tr><td style="color: #B8B8B8">Where the money is</td><td>Described in statements</td><td style="color: #00ECFC">Trading account visible on-chain</td></tr>
-<tr><td style="color: #B8B8B8">Returns</td><td>Reported by the manager</td><td style="color: #00ECFC">Recomputable by anyone</td></tr>
-<tr><td style="color: #B8B8B8">How often you see it</td><td>Monthly or quarterly</td><td style="color: #00ECFC">Continuously, on-chain</td></tr>
-</tbody></table></div>
-</section>
-<div class="cdv" aria-hidden="true"><i class="t l"></i><i class="t r"></i><i class="p l"></i><i class="p r"></i><i class="n"></i></div>
-<section id="invest" class="cs" style="display: block; padding: 56px 40px; margin: 28px 0">
-<span class="ck tl" aria-hidden="true"></span><span class="ck tr" aria-hidden="true"></span><span class="ck bl" aria-hidden="true"></span><span class="ck br" aria-hidden="true"></span>
-<svg class="trc" width="24" height="160" style="left: -1px; top: 34px" aria-hidden="true"><path class="b" d="M0.5 0 V70 L12.5 82 V156"></path><path class="p" d="M0.5 0 V70 L12.5 82 V156" stroke="#E0784D"></path><circle cx="12.5" cy="156" r="3" fill="#101014" stroke="#E0784D"></circle></svg>
-<svg class="trc" width="24" height="160" style="right: -1px; bottom: 34px" aria-hidden="true"><path class="b" d="M23.5 160 V90 L11.5 78 V4"></path><path class="p" d="M23.5 160 V90 L11.5 78 V4" stroke="#00ECFC"></path><circle cx="11.5" cy="4" r="3" fill="#101014" stroke="#00ECFC"></circle></svg>
-<div style="text-align: center; width: 100%"><h2 style="font-size: 20px; font-weight: 600; margin: 0 0 12px">Investors</h2>
-<p style="color: #EDEDED; margin: 0 auto 8px; max-width: 520px">Trading decisions are made by [manager name(s)], and every trade is on the public record above. Investors can log in to see their balance and open positions at any time.</p>
-<p style="color: #B8B8B8; margin: 0 auto 24px; max-width: 520px; font-size: 14px">Minimum [amount] · management [X]% · performance [X]%</p><p style="color: #B8B8B8; margin: -16px auto 24px; max-width: 520px; font-size: 12px">Open to accredited investors only. Terms are set out in the fund's offering documents.</p>
-<div style="display: flex; gap: 32px; justify-content: center; flex-wrap: wrap; font-weight: 600"><a href="portal.html" style="color: #00ECFC">Investor login</a><a href="#invest" style="color: #E0784D">Request investor access</a></div></div>
-</section>
-<div class="cdv" aria-hidden="true"><i class="t l"></i><i class="t r"></i><i class="p l"></i><i class="p r"></i><i class="n"></i></div>
-
+<div class="cdv" id="tools" aria-hidden="true"><i class="t l"></i><i class="t r"></i><i class="p l"></i><i class="p r"></i><i class="n"></i></div>
+<div class="grid" id="grid"></div>
 </main>
-<footer style="display: flex; justify-content: center; gap: 32px; padding: 24px 0 32px">
-<a href="#x" aria-label="X"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"></path></svg></a>
-<a href="#gh" aria-label="GitHub"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M9 20v-3a3 3 0 0 1 6 0v3"></path></svg></a>
-<a href="#tg" aria-label="Telegram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" aria-hidden="true"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"></path></svg></a>
-</footer>
-<p style="text-align: center; font-size: 11px; color: #B8B8B8; margin: 0; padding: 0 28px 28px">© 2026 Plainsight Capital · This site is for information only. It is not an offer to sell, or a solicitation of an offer to buy, any security. Any offering will be made only to accredited investors through private offering documents. Nothing here is investment, tax or legal advice. Trading digital assets and perpetual futures carries substantial risk, including the loss of your entire investment. Past performance does not guarantee future results. On-chain records show trades and balances; they are not a financial audit or a promise of returns. Charts and rows show sample data until connected to the fund account.</p>
-</div>
-
+<footer>© 2026 Qarvel · Concepts only. Every number on this page is mock data.</footer>
+<script src="/js/gallery.js" defer></script>
 </body>
 </html>
