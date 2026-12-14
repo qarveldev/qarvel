@@ -1,0 +1,27 @@
+{
+  // Live site: qarvel.xyz (deployed from the "main" branch)
+  "name": "qarvel",
+  "compatibility_date": "2026-12-08",
+  "assets": { "directory": "./public" },
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "qarvel.xyz", "custom_domain": true },
+    { "pattern": "www.qarvel.xyz", "custom_domain": true }
+  ],
+  "observability": { "enabled": true },
+
+  "env": {
+    // Test site: staging.qarvel.xyz (deployed from the "staging" branch, behind Cloudflare Access)
+    "staging": {
+      "name": "qarvel-staging",
+      "assets": { "directory": "./public" },
+      "workers_dev": false,
+      "preview_urls": false,
+      "routes": [
+        { "pattern": "staging.qarvel.xyz", "custom_domain": true }
+      ],
+      "observability": { "enabled": true }
+    }
+  }
+}
